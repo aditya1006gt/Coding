@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/aditya1006gt/Coding/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/aditya1006gt/Coding/tree/master/0012-integer-to-roman) |
+| [0050-powx-n](https://github.com/aditya1006gt/Coding/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/aditya1006gt/Coding/tree/master/0062-unique-paths) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aditya1006gt/Coding/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aditya1006gt/Coding/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/aditya1006gt/Coding/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/aditya1006gt/Coding/tree/master/0050-powx-n) |
 ## Sorting
 |  |
 | ------- |
