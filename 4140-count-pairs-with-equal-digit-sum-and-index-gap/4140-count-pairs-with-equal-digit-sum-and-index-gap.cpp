@@ -10,16 +10,14 @@ public:
     }
     long long countPairs(vector<int>& nums, int d) {
         int n=nums.size();
-        vector<int>freq(82,0);
         long long ans=0;
-        
-        for(int j=d;j<n;j++){
-            int l=calcdgt(nums[j-d]);
-            freq[l]++;
-            int curr=calcdgt(nums[j]);
-            ans+=freq[curr];
+        vector<int>freq(82,0);
+        for(int i=d;i<n;i++) {
+            int cdt=calcdgt(nums[i]);
+            int dt=calcdgt(nums[i-d]);
+            freq[dt]++;
+            ans+=freq[cdt];
         }
-
         return ans;
     }
 };
