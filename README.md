@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/aditya1006gt/Coding/tree/master/1882-process-tasks-using-servers) |
 | [1936-add-minimum-number-of-rungs](https://github.com/aditya1006gt/Coding/tree/master/1936-add-minimum-number-of-rungs) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/aditya1006gt/Coding/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
+| [2401-longest-nice-subarray](https://github.com/aditya1006gt/Coding/tree/master/2401-longest-nice-subarray) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/aditya1006gt/Coding/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aditya1006gt/Coding/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2766-relocate-marbles](https://github.com/aditya1006gt/Coding/tree/master/2766-relocate-marbles) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1871-jump-game-vii](https://github.com/aditya1006gt/Coding/tree/master/1871-jump-game-vii) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/aditya1006gt/Coding/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/aditya1006gt/Coding/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2401-longest-nice-subarray](https://github.com/aditya1006gt/Coding/tree/master/2401-longest-nice-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/aditya1006gt/Coding/tree/master/3364-minimum-positive-sum-subarray) |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/aditya1006gt/Coding/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 ## Hash Table
@@ -418,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0898-bitwise-ors-of-subarrays](https://github.com/aditya1006gt/Coding/tree/master/0898-bitwise-ors-of-subarrays) |
+| [2401-longest-nice-subarray](https://github.com/aditya1006gt/Coding/tree/master/2401-longest-nice-subarray) |
 | [3011-find-if-array-can-be-sorted](https://github.com/aditya1006gt/Coding/tree/master/3011-find-if-array-can-be-sorted) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aditya1006gt/Coding/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/aditya1006gt/Coding/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
