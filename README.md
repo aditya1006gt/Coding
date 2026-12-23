@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/aditya1006gt/Coding/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aditya1006gt/Coding/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2766-relocate-marbles](https://github.com/aditya1006gt/Coding/tree/master/2766-relocate-marbles) |
+| [2905-find-indices-with-index-and-value-difference-ii](https://github.com/aditya1006gt/Coding/tree/master/2905-find-indices-with-index-and-value-difference-ii) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/aditya1006gt/Coding/tree/master/2944-minimum-number-of-coins-for-fruits) |
 | [3011-find-if-array-can-be-sorted](https://github.com/aditya1006gt/Coding/tree/master/3011-find-if-array-can-be-sorted) |
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/aditya1006gt/Coding/tree/master/3072-distribute-elements-into-two-arrays-ii) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aditya1006gt/Coding/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1616-split-two-strings-to-make-palindrome](https://github.com/aditya1006gt/Coding/tree/master/1616-split-two-strings-to-make-palindrome) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/aditya1006gt/Coding/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [2905-find-indices-with-index-and-value-difference-ii](https://github.com/aditya1006gt/Coding/tree/master/2905-find-indices-with-index-and-value-difference-ii) |
 | [3983-subsequence-after-one-replacement](https://github.com/aditya1006gt/Coding/tree/master/3983-subsequence-after-one-replacement) |
 | [4026-maximum-gap-between-stations](https://github.com/aditya1006gt/Coding/tree/master/4026-maximum-gap-between-stations) |
 ## Dynamic Programming
