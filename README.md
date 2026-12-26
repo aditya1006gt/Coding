@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/aditya1006gt/Coding/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/aditya1006gt/Coding/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/aditya1006gt/Coding/tree/master/0075-sort-colors) |
+| [0152-maximum-product-subarray](https://github.com/aditya1006gt/Coding/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/aditya1006gt/Coding/tree/master/0221-maximal-square) |
 | [0239-sliding-window-maximum](https://github.com/aditya1006gt/Coding/tree/master/0239-sliding-window-maximum) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/aditya1006gt/Coding/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/aditya1006gt/Coding/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/aditya1006gt/Coding/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/aditya1006gt/Coding/tree/master/0072-edit-distance) |
+| [0152-maximum-product-subarray](https://github.com/aditya1006gt/Coding/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/aditya1006gt/Coding/tree/master/0221-maximal-square) |
 | [0516-longest-palindromic-subsequence](https://github.com/aditya1006gt/Coding/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/aditya1006gt/Coding/tree/master/0583-delete-operation-for-two-strings) |
