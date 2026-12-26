@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2453-destroy-sequential-targets](https://github.com/aditya1006gt/Coding/tree/master/2453-destroy-sequential-targets) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/aditya1006gt/Coding/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aditya1006gt/Coding/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2615-sum-of-distances](https://github.com/aditya1006gt/Coding/tree/master/2615-sum-of-distances) |
 | [2766-relocate-marbles](https://github.com/aditya1006gt/Coding/tree/master/2766-relocate-marbles) |
 | [2905-find-indices-with-index-and-value-difference-ii](https://github.com/aditya1006gt/Coding/tree/master/2905-find-indices-with-index-and-value-difference-ii) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/aditya1006gt/Coding/tree/master/2944-minimum-number-of-coins-for-fruits) |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/aditya1006gt/Coding/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2364-count-number-of-bad-pairs](https://github.com/aditya1006gt/Coding/tree/master/2364-count-number-of-bad-pairs) |
 | [2453-destroy-sequential-targets](https://github.com/aditya1006gt/Coding/tree/master/2453-destroy-sequential-targets) |
+| [2615-sum-of-distances](https://github.com/aditya1006gt/Coding/tree/master/2615-sum-of-distances) |
 | [2766-relocate-marbles](https://github.com/aditya1006gt/Coding/tree/master/2766-relocate-marbles) |
 | [3164-find-the-number-of-good-pairs-ii](https://github.com/aditya1006gt/Coding/tree/master/3164-find-the-number-of-good-pairs-ii) |
 | [3371-identify-the-largest-outlier-in-an-array](https://github.com/aditya1006gt/Coding/tree/master/3371-identify-the-largest-outlier-in-an-array) |
@@ -434,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1838-frequency-of-the-most-frequent-element](https://github.com/aditya1006gt/Coding/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1871-jump-game-vii](https://github.com/aditya1006gt/Coding/tree/master/1871-jump-game-vii) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/aditya1006gt/Coding/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2615-sum-of-distances](https://github.com/aditya1006gt/Coding/tree/master/2615-sum-of-distances) |
 | [3364-minimum-positive-sum-subarray](https://github.com/aditya1006gt/Coding/tree/master/3364-minimum-positive-sum-subarray) |
 | [3698-split-array-with-minimum-difference](https://github.com/aditya1006gt/Coding/tree/master/3698-split-array-with-minimum-difference) |
 | [3709-design-exam-scores-tracker](https://github.com/aditya1006gt/Coding/tree/master/3709-design-exam-scores-tracker) |
