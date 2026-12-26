@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/aditya1006gt/Coding/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2364-count-number-of-bad-pairs](https://github.com/aditya1006gt/Coding/tree/master/2364-count-number-of-bad-pairs) |
 | [2401-longest-nice-subarray](https://github.com/aditya1006gt/Coding/tree/master/2401-longest-nice-subarray) |
+| [2453-destroy-sequential-targets](https://github.com/aditya1006gt/Coding/tree/master/2453-destroy-sequential-targets) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/aditya1006gt/Coding/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aditya1006gt/Coding/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2766-relocate-marbles](https://github.com/aditya1006gt/Coding/tree/master/2766-relocate-marbles) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/aditya1006gt/Coding/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/aditya1006gt/Coding/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2364-count-number-of-bad-pairs](https://github.com/aditya1006gt/Coding/tree/master/2364-count-number-of-bad-pairs) |
+| [2453-destroy-sequential-targets](https://github.com/aditya1006gt/Coding/tree/master/2453-destroy-sequential-targets) |
 | [2766-relocate-marbles](https://github.com/aditya1006gt/Coding/tree/master/2766-relocate-marbles) |
 | [3164-find-the-number-of-good-pairs-ii](https://github.com/aditya1006gt/Coding/tree/master/3164-find-the-number-of-good-pairs-ii) |
 | [3371-identify-the-largest-outlier-in-an-array](https://github.com/aditya1006gt/Coding/tree/master/3371-identify-the-largest-outlier-in-an-array) |
@@ -461,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/aditya1006gt/Coding/tree/master/1267-count-servers-that-communicate) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/aditya1006gt/Coding/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/aditya1006gt/Coding/tree/master/2364-count-number-of-bad-pairs) |
+| [2453-destroy-sequential-targets](https://github.com/aditya1006gt/Coding/tree/master/2453-destroy-sequential-targets) |
 | [3371-identify-the-largest-outlier-in-an-array](https://github.com/aditya1006gt/Coding/tree/master/3371-identify-the-largest-outlier-in-an-array) |
 | [3805-count-caesar-cipher-pairs](https://github.com/aditya1006gt/Coding/tree/master/3805-count-caesar-cipher-pairs) |
 | [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/aditya1006gt/Coding/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
