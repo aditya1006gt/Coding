@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3011-find-if-array-can-be-sorted](https://github.com/aditya1006gt/Coding/tree/master/3011-find-if-array-can-be-sorted) |
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/aditya1006gt/Coding/tree/master/3072-distribute-elements-into-two-arrays-ii) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/aditya1006gt/Coding/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/aditya1006gt/Coding/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [3164-find-the-number-of-good-pairs-ii](https://github.com/aditya1006gt/Coding/tree/master/3164-find-the-number-of-good-pairs-ii) |
 | [3207-maximum-points-after-enemy-battles](https://github.com/aditya1006gt/Coding/tree/master/3207-maximum-points-after-enemy-battles) |
 | [3281-maximize-score-of-numbers-in-ranges](https://github.com/aditya1006gt/Coding/tree/master/3281-maximize-score-of-numbers-in-ranges) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1814-count-nice-pairs-in-an-array](https://github.com/aditya1006gt/Coding/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/aditya1006gt/Coding/tree/master/2364-count-number-of-bad-pairs) |
 | [3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k](https://github.com/aditya1006gt/Coding/tree/master/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k) |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/aditya1006gt/Coding/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [3360-stone-removal-game](https://github.com/aditya1006gt/Coding/tree/master/3360-stone-removal-game) |
 | [3468-find-the-number-of-copy-arrays](https://github.com/aditya1006gt/Coding/tree/master/3468-find-the-number-of-copy-arrays) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/aditya1006gt/Coding/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -304,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2453-destroy-sequential-targets](https://github.com/aditya1006gt/Coding/tree/master/2453-destroy-sequential-targets) |
 | [2615-sum-of-distances](https://github.com/aditya1006gt/Coding/tree/master/2615-sum-of-distances) |
 | [2766-relocate-marbles](https://github.com/aditya1006gt/Coding/tree/master/2766-relocate-marbles) |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/aditya1006gt/Coding/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [3164-find-the-number-of-good-pairs-ii](https://github.com/aditya1006gt/Coding/tree/master/3164-find-the-number-of-good-pairs-ii) |
 | [3371-identify-the-largest-outlier-in-an-array](https://github.com/aditya1006gt/Coding/tree/master/3371-identify-the-largest-outlier-in-an-array) |
 | [3790-smallest-all-ones-multiple](https://github.com/aditya1006gt/Coding/tree/master/3790-smallest-all-ones-multiple) |
@@ -472,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1814-count-nice-pairs-in-an-array](https://github.com/aditya1006gt/Coding/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/aditya1006gt/Coding/tree/master/2364-count-number-of-bad-pairs) |
 | [2453-destroy-sequential-targets](https://github.com/aditya1006gt/Coding/tree/master/2453-destroy-sequential-targets) |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/aditya1006gt/Coding/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [3371-identify-the-largest-outlier-in-an-array](https://github.com/aditya1006gt/Coding/tree/master/3371-identify-the-largest-outlier-in-an-array) |
 | [3805-count-caesar-cipher-pairs](https://github.com/aditya1006gt/Coding/tree/master/3805-count-caesar-cipher-pairs) |
 | [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/aditya1006gt/Coding/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
